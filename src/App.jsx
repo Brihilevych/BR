@@ -3,17 +3,17 @@ import './App.css'
 
 const photos = [
   {
-    src: '/memories-1.svg',
+    src: `${import.meta.env.BASE_URL}memories-1.svg`,
     title: 'Твій найкращий день',
     text: 'Пам’ятаймо всі моменти, коли світ навколо здавався трохи теплішим.',
   },
   {
-    src: '/memories-2.svg',
+    src: `${import.meta.env.BASE_URL}memories-2.svg`,
     title: 'Ми',
     text: 'Маленькі пригоди, довгі розмови та щастя просто поруч.',
   },
   {
-    src: '/memories-3.svg',
+    src: `${import.meta.env.BASE_URL}memories-3.svg`,
     title: 'Разом',
     text: 'Нехай у майбутньому буде ще більше таких кадрів.',
   },
